@@ -42,8 +42,7 @@ const App: React.FC = () => {
   const [isSessionLoading, setIsSessionLoading] = useState(true);
   
   const isInitialLoad = useRef(true);
-  const apiKey = process.env.API_KEY;
-
+const apiKey = import.meta.env.VITE_GEMINI_API_KEY || "";
   // --- AUDIO INIT ---
   useEffect(() => {
     const initAudio = () => {
